@@ -19,7 +19,6 @@ Sistem, ayrıştırıcı düzlemi ($w \cdot x + b = 0$) hesaplarken şu yönteml
 - **Optimum Sınır:** Hesaplanan sınırın neden en güvenli olduğu, her iki engel grubunun "Destek Vektörleri"ne (en yakın noktalar) tam olarak eşit ve maksimum uzaklıkta olmasıyla ispatlanmıştır.
 
 ## 🏗️ Yazılım Mimarisi (OOP)
-Proje, puanlama kriterlerinde belirtilen "Katmanların İzolasyonu" prensibine göre tasarlanmıştır:
 - **`model`**: `Point` ve `Boundary` sınıfları ile veri kapsülleme (Encapsulation).
 - **`service`**: `SVMTrainer` sınıfı ile iş mantığının (Business Logic) ayrıştırılması.
 - **`ui`**: `Visualizer` sınıfı ile grafiksel sunum (Java Swing).
